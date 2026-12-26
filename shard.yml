@@ -1,0 +1,10 @@
+name: ara4640
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Circuits & Soldering Planner — Local circuits & soldering planner with goals, tasks, deadlines and on-device reminders (ARA 4640, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4640:
+    main: src/main.cr
